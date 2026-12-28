@@ -69,7 +69,7 @@ dependencies = [
 
 [[package]]
 name = "num_enum"
-version = "0.7.6"
+version = "0.7.7"
 dependencies = [
  "anyhow",
  "num_enum_derive",
@@ -80,7 +80,7 @@ dependencies = [
 
 [[package]]
 name = "num_enum_derive"
-version = "0.7.6"
+version = "0.7.7"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",

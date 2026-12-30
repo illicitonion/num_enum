@@ -1,7 +1,17 @@
 # num_enum
 
 Procedural macros to make inter-operation between primitives and enums easier.
-This crate is no_std compatible.
+This crate is `no_std` compatible when its default `std` feature is disabled. In a
+`no_std` project, use the following dependency configuration:
+
+```toml
+[dependencies]
+num_enum = { version = "0.7", default-features = false }
+```
+
+`TryFromPrimitiveError` implements `core::error::Error` on Rust 1.81 and later.
+On older Rust versions, its `std::error::Error` implementation is available only
+with the `std` feature enabled.
 
 [![crates.io](https://img.shields.io/crates/v/num_enum.svg)](https://crates.io/crates/num_enum)
 [![Documentation](https://docs.rs/num_enum/badge.svg)](https://docs.rs/num_enum)
